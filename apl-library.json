@@ -1,20 +1,20 @@
 {
-  "name": "quantized_mesh_tile",
-  "package": "quantized-mesh-tile",
-  "version": "1.0.0",
-  "title": "مكتبة quantized_mesh_tile — مكتبة quantized_mesh_tile للغة APL للغة APL",
-  "description": "مكتبة quantized_mesh_tile للغة APL. كلمات عربية للغة APL تلف حزمة quantized_mesh_tile.",
-  "entry": "quantized_mesh_tile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "quantized-mesh-tile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "quantized_mesh_tile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-quantized_mesh_tile"
+ "name": "quantized_mesh_tile",
+ "package": "quantized-mesh-tile",
+ "version": "1.0.0",
+ "title": "مكتبة quantized_mesh_tile للغة APL",
+ "description": "مكتبة quantized_mesh_tile للغة APL. كلمات عربية للغة APL تلف حزمة quantized_mesh_tile.",
+ "entry": "quantized_mesh_tile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "quantized-mesh-tile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "quantized_mesh_tile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-quantized_mesh_tile"
 }
